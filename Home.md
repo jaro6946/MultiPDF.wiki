@@ -16,8 +16,17 @@ python3 MultiPDF.py ExamplePDF.pdf
 
 It makes a CSV template that can be imported into excel that you can fill with your information. Export or save the spreadsheet as a CSV.
 
+Notice, the csv will include the name of the fields and any text that was already in the form - in this case the word "ok".
+
 ![](https://github.com/jaro6946/MultiPDF/blob/master/Screen%20Shot%202018-12-02%20at%204.34.36%20PM.png)
+
+Here I added some file names, folder name for the pdfs to be saved, and text for the pdfs.
+
+![](https://github.com/jaro6946/MultiPDF/blob/master/Screen%20Shot%202018-12-02%20at%204.37.38%20PM.png)
 
 Next step, Edit your CSV with the info you want to put in your pdfs and save
 
 Final step, make your pdfs: python3 MultiPDF.py PDF_Fields.csv ExamplePDF.pdf
+
+Here is one of the pdfs opened in Chrome.
+![](https://github.com/jaro6946/MultiPDF/blob/master/Screen%20Shot%202018-12-02%20at%204.40.27%20PM.png)
