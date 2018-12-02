@@ -14,7 +14,9 @@ First step, make csv template:
 
 python3 MultiPDF.py ExamplePDF.pdf
 
-It makes a CSV template that can be imported into excel that you can fill with your information. Export or save the spreadsheet as a CSV
+It makes a CSV template that can be imported into excel that you can fill with your information. Export or save the spreadsheet as a CSV.
+
+![](https://github.com/jaro6946/MultiPDF/blob/master/Screen%20Shot%202018-12-02%20at%204.34.36%20PM.png)
 
 Next step, Edit your CSV with the info you want to put in your pdfs and save
 
