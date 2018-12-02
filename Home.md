@@ -16,7 +16,9 @@ python3 MultiPDF.py ExamplePDF.pdf
 
 It makes a CSV template that can be imported into excel that you can fill with your information. Export or save the spreadsheet as a CSV.
 
-Notice, the csv will include the name of the fields and any text that was already in the form - in this case the word "ok".
+Notice, the csv will include the name of the fields and any text that was already in the form - in this case the word "ok".  Rows 1 through 4 are for the name that comes after all the files, the folder name and path (you can leave this as "Current Directory" or put a specific path for each folder, and the name that starts all files (i.e. the file name).  Row 5 and below are the form names.
+
+Anything you put in rows 1-3 can be specified specifically by you.  Each file can be put in it's own folder if you want.  If you just leave one item in column 2, it will be used by all of the PDFs.
 
 ![](https://github.com/jaro6946/MultiPDF/blob/master/Screen%20Shot%202018-12-02%20at%204.34.36%20PM.png)
 
