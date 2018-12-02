@@ -20,11 +20,11 @@ Notice, the csv will include the name of the fields and any text that was alread
 
 ![](https://github.com/jaro6946/MultiPDF/blob/master/Screen%20Shot%202018-12-02%20at%204.34.36%20PM.png)
 
+Next step, Edit your CSV with the info you want to put in your pdfs and save
+
 Here I added some file names, folder name for the pdfs to be saved, and text for the pdfs.
 
 ![](https://github.com/jaro6946/MultiPDF/blob/master/Screen%20Shot%202018-12-02%20at%204.37.38%20PM.png)
-
-Next step, Edit your CSV with the info you want to put in your pdfs and save
 
 Final step, make your pdfs: python3 MultiPDF.py PDF_Fields.csv ExamplePDF.pdf
 
