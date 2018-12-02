@@ -10,6 +10,8 @@ Limitations: You must open your completed PDFs with Mac Preview and save them th
 
 Adobe products will not work to open these files for reasons talked about here https://github.com/pmaupin/pdfrw/issues/84. If you are getting errors regarding encryption, you may have to use https://smallpdf.com/unlock-pdf to unlock the PDF before you use this program.
 
+You can merge your finished documents into one pdf using https://smallpdf.com/merge-pdf.  This would make it easy to print.
+
 Methods: 
 get_field_keys(input_pdf_path) This function is the first step.  It makes a CSV template that can be imported into excel that you can fill with your information. Export or save the spreadsheet as a CSV and then use it's file path as an argument in the write_fillable_pdf method.
 
